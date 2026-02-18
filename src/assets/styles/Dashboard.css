@@ -1,0 +1,113 @@
+.dashboard-wrapper {
+  --dash-bg: #0a0c10;
+  --dash-card-bg: rgba(15, 17, 26, 0.7);
+  --dash-accent: #3b82f6;
+
+  background-color: var(--dash-bg);
+  min-height: 100vh;
+  padding: 40px;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  position: relative; 
+  overflow: hidden; 
+}
+
+.dashboard-wrapper::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(from 0deg,
+      #ff00c8,
+      #00ffe7,
+      #8b5cf6,
+      #ec4899,
+      #14b8a6,
+      #ff00c8);
+  animation: rotateBG 15s linear infinite;
+  opacity: 0.12; 
+  filter: blur(100px); 
+  z-index: 0;
+}
+
+.dashboard-header, 
+.stats-grid, 
+.charts-container {
+  position: relative;
+  z-index: 1;
+  animation: fadeUp 0.8s ease-out; 
+}
+
+.header-title { font-size: 2.2rem; font-weight: 800; margin: 0; }
+.blue-gradient { color: var(--dash-accent); }
+.header-subtitle { color: #94a3b8; margin-top: 8px; }
+
+.stat-card, .chart-card {
+  background: var(--dash-card-bg);
+  backdrop-filter: blur(20px); 
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(59, 130, 246, 0.5);
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.5);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.icon-wrapper {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.stat-label { color: #94a3b8; font-size: 0.85rem; font-weight: 500; }
+.stat-value { font-size: 1.8rem; font-weight: 700; margin-top: 5px; }
+
+.charts-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+.chart-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* انیمیشن‌ها */
+@keyframes rotateBG {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.spin { animation: rotation 1s infinite linear; }
+@keyframes rotation { from { transform: rotate(0deg); } to { transform: rotate(359deg); } }
+
+@media (max-width: 992px) {
+  .charts-container { grid-template-columns: 1fr; }
+}

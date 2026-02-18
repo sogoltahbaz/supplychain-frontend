@@ -1,0 +1,102 @@
+
+.admin-roles-wrapper {
+  position: relative !important;
+  min-height: 100vh !important;
+  width: 100% !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  padding: 24px !important;
+  background: linear-gradient(to bottom right, #0f2027, #203a43, #2c5364) !important;
+  overflow: hidden !important;
+  direction: rtl !important;
+}
+
+.admin-roles-wrapper::before {
+  content: '' !important;
+  position: absolute !important;
+  top: -50% !important;
+  left: -50% !important;
+  width: 200% !important;
+  height: 200% !important;
+  background: conic-gradient(
+    from 0deg,
+    #ff00c8,
+    #00ffe7,
+    #8b5cf6,
+    #ec4899,
+    #14b8a6,
+    #ff00c8
+  ) !important;
+  animation: adminRotateBG 15s linear infinite !important;
+  opacity: 0.12 !important;
+  filter: blur(120px) !important;
+  z-index: 0 !important;
+}
+
+@keyframes adminRotateBG {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.admin-roles-inner {
+  position: relative !important;
+  z-index: 1 !important;
+  width: 100% !important;
+  max-width: 1000px !important;
+}
+
+.admin-roles-wrapper .MuiCard-root {
+  position: relative !important;
+  z-index: 1 !important;
+  border-radius: 32px !important;
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+.admin-roles-wrapper .MuiTypography-h5,
+.admin-roles-wrapper .MuiTypography-subtitle1,
+.admin-roles-wrapper .MuiTypography-subtitle2 {
+  color: #1e3c72 !important;
+  font-weight: 700 !important;
+}
+
+.admin-roles-wrapper .MuiButton-root {
+  background: linear-gradient(135deg, #263238, #37474f) !important;
+  color: #cfd8dc !important;
+  border-radius: 14px !important;
+  border: 1px solid #00acc1 !important;
+  text-transform: none !important;
+  transition: all .25s ease !important;
+}
+
+.admin-roles-wrapper .MuiButton-root:hover {
+  background: linear-gradient(135deg, #455a64, #263238) !important;
+  transform: scale(1.015) !important;
+  box-shadow: 0 8px 18px rgba(0, 255, 255, 0.15) !important;
+}
+
+.admin-roles-wrapper .MuiButton-root .MuiCircularProgress-root {
+  color: #fff !important;
+}
+
+.admin-roles-wrapper .MuiTextField-root input {
+  text-align: right !important;
+}
+
+.admin-roles-wrapper .MuiTextField-root input[dir="ltr"] {
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+.admin-roles-wrapper .MuiChip-root {
+  font-weight: 600 !important;
+}
+
+@media (max-width: 640px) {
+  .admin-roles-wrapper { padding: 16px !important; }
+  .admin-roles-wrapper .MuiCard-root { border-radius: 24px !important; }
+}

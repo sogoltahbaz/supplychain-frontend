@@ -1,0 +1,14 @@
+@font-face {
+    font-family: Vazir;
+    src: url('./assets/fonts/Vazir/Vazir.eot');
+    src: url('./assets/fonts/Vazir/Vazir.eot?#iefix') format('./assets/fonts/Vazir/Vazir-opentype'),
+        url('./assets/fonts/Vazir/Vazir.woff') format('woff'),
+        url('./assets/fonts/Vazir/Vazir.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    font-family: 'Vazir' !important;
+    box-sizing: border-box;
+}

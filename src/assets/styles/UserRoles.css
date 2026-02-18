@@ -1,0 +1,222 @@
+.rolesSection {
+  padding: 10px 8% 80px;
+  background: rgba(10, 10, 10, 0.5);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sectionHeader h2 {
+  font-size: 2.8rem;
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.highlight {
+  color: #00bcd4;
+  position: relative;
+}
+
+.highlight::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #00bcd4;
+  border-radius: 2px;
+  opacity: 0.5;
+}
+
+.sectionSubtitle {
+  color: #b0bec5;
+  font-size: 1.1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.rolesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.roleCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 35px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.roleCard:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.iconCircle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.roleIcon {
+  font-size: 2.5rem;
+}
+
+.titleBox {
+  text-align: right;
+}
+
+.titleBox h3 {
+  color: #ffffff;
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.subtitle {
+  color: #b0bec5;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.cardBody {
+  margin-bottom: 25px;
+}
+
+.featuresList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.featuresList li {
+  color: #b0bec5;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  padding-right: 25px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.featuresList li:last-child {
+  margin-bottom: 0;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+
+.cardLine {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 0 0 20px 20px;
+}
+
+/* ریسپانسیو */
+@media (max-width: 1000px) {
+  .rolesGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  
+  .roleCard:last-child {
+    grid-column: span 2;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .rolesSection {
+    padding: 60px 5%;
+  }
+  
+  .sectionHeader h2 {
+    font-size: 2.3rem;
+  }
+  
+  .rolesGrid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .roleCard:last-child {
+    grid-column: 1;
+  }
+  
+  .roleCard {
+    padding: 30px;
+  }
+  
+  .iconCircle {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .roleIcon {
+    font-size: 2.2rem;
+  }
+  
+  .titleBox h3 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sectionHeader h2 {
+    font-size: 2rem;
+  }
+  
+  .cardTop {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  
+  .titleBox {
+    text-align: center;
+  }
+  
+  .featuresList li {
+    padding-right: 20px;
+  }
+}

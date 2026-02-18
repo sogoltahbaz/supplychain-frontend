@@ -1,0 +1,220 @@
+.lifecycleSection {
+  padding: 20px 8% 80px;
+  position: relative;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sectionHeader2 {
+  text-align: center;
+  margin-bottom: 200px;
+}
+
+.sectionHeader2 h2 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.highlight {
+  color: #00bcd4;
+  position: relative;
+  display: inline-block;
+}
+
+.highlight::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #00bcd4, transparent);
+  border-radius: 2px;
+}
+
+.sectionSubtitle {
+  color: #b0bec5;
+  font-size: 1.1rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.lifecycleSteps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.stepCard {
+  flex: 1;
+  max-width: 320px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 35px 25px;
+  text-align: center;
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.stepCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.stepIconWrapper {
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.stepIconBackground {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.stepCard:hover .stepIconBackground {
+  transform: scale(1.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.stepIcon {
+  font-size: 2.8rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.stepContent {
+  margin-bottom: 15px;
+}
+
+.stepTitle {
+  color: #ffffff;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.stepDesc {
+  color: #b0bec5;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* فلش برعکس */
+.stepArrow {
+  position: absolute;
+  top: 50%;
+  left: -30px; /* تغییر از right به left */
+  transform: translateY(-50%) rotate(180deg); /* چرخش 180 درجه */
+  color: #00bcd4;
+  font-size: 1.8rem;
+  opacity: 0.5;
+  animation: arrowPulse 2s infinite;
+}
+
+@keyframes arrowPulse {
+  0%, 100% { opacity: 0.3; transform: translateY(-50%) translateX(0) rotate(360deg); }
+  50% { opacity: 0.7; transform: translateY(-50%) translateX(-5px) rotate(360deg); }
+}
+
+/* خط اتصال بین کارت‌ها */
+.lifecycleSteps::before {
+  content: '';
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  right: 50%;
+  height: 2px;
+  background: linear-gradient(90deg, 
+    rgba(0, 188, 212, 0.2), 
+    rgba(0, 188, 212, 0.1)
+  );
+  z-index: -1;
+}
+
+/* ریسپانسیو */
+@media (max-width: 1000px) {
+  .lifecycleSteps {
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  .stepCard {
+    max-width: 400px;
+    width: 100%;
+  }
+  
+  .stepArrow {
+    display: none;
+  }
+  
+  .lifecycleSteps::before {
+    top: 0;
+    bottom: 0;
+    left: 40px;
+    right: auto;
+    width: 2px;
+    height: calc(100% - 80px);
+    background: linear-gradient(to bottom, 
+      rgba(0, 188, 212, 0.2), 
+      rgba(0, 188, 212, 0.1)
+    );
+  }
+}
+
+@media (max-width: 768px) {
+  .lifecycleSection {
+    padding: 60px 5%;
+  }
+  
+  .sectionHeader2 h2 {
+    font-size: 2rem;
+  }
+  
+  .stepCard {
+    padding: 30px 20px;
+  }
+  
+  .stepIconBackground {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .stepIcon {
+    font-size: 2.3rem;
+  }
+  
+  .stepTitle {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sectionHeader2 h2 {
+    font-size: 1.8rem;
+  }
+  
+  .sectionSubtitle {
+    font-size: 1rem;
+  }
+  
+  .stepCard {
+    padding: 25px 20px;
+  }
+}

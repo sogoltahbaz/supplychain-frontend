@@ -1,0 +1,356 @@
+.featuresSection {
+  padding: 10px 8% 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.sectionHeader h2 {
+  font-size: 2.8rem;
+  color: #ffffff;
+  margin-bottom: 5px ;
+  font-weight: 700;
+}
+
+.highlight {
+  color: #00bcd4;
+  position: relative;
+}
+
+.highlight::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #00bcd4;
+  border-radius: 2px;
+  opacity: 0.5;
+}
+
+.sectionSubtitle {
+  color: #b0bec5;
+  font-size: 1.1rem;
+  margin-top: 5px;
+}
+
+.featuresContainer {
+  position: relative;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.featureCenter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  text-align: center;
+}
+
+.centerCircle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: rgba(0, 188, 212, 0.1);
+  border: 2px solid rgba(0, 188, 212, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.pulseRing {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 188, 212, 0.2);
+  animation: pulse 3s infinite;
+}
+
+.pulseRing.delay {
+  animation-delay: 1.5s;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+.centerIcon {
+  font-size: 4rem;
+  color: #00bcd4;
+}
+
+.centerText {
+  color: white;
+}
+
+.centerText h3 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.centerText p {
+  color: #b0bec5;
+  font-size: 0.95rem;
+}
+
+.featureWheel {
+  position: relative;
+  width: 100%;
+  height: 600px; 
+}
+
+.featureItem {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transform-origin: center;
+  transform: 
+    translate(-50%, -50%)
+    rotate(var(--angle))
+    translateY(-280px)
+    rotate(calc(-1 * var(--angle)));
+  transition: all 0.5s ease;
+  text-align: center;
+  width: 220px;
+}
+
+.featureItem:hover {
+  transform: 
+    translate(-50%, -50%)
+    rotate(var(--angle))
+    translateY(-300px) 
+    rotate(calc(-1 * var(--angle)));
+}
+
+.itemConnector {
+  position: absolute;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 80px; 
+  background: linear-gradient(to top, rgba(0, 188, 212, 0.3), transparent);
+}
+
+.itemIcon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.featureItem:hover .itemIcon {
+  transform: scale(1.1);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+.itemContent {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  min-width: 200px;
+}
+
+.itemContent h4 {
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.itemContent p {
+  color: #b0bec5;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.featuresContainer::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 550px; 
+  height: 550px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  z-index: -1;
+}
+
+@media (min-width: 1200px) {
+  .featureWheel {
+    height: 650px;
+  }
+  
+  .featureItem {
+    transform: 
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translateY(-300px)
+      rotate(calc(-1 * var(--angle)));
+    width: 240px;
+  }
+  
+  .featureItem:hover {
+    transform: 
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translateY(-320px)
+      rotate(calc(-1 * var(--angle)));
+  }
+  
+  .featuresContainer::before {
+    width: 600px;
+    height: 600px;
+  }
+}
+
+@media (max-width: 900px) {
+  .featuresContainer {
+    min-height: 900px; 
+  }
+  
+  .featureWheel {
+    height: 800px;
+  }
+  
+  .featureItem {
+    transform: 
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translateY(-320px) 
+      rotate(calc(-1 * var(--angle)));
+    width: 200px;
+  }
+  
+  .featureItem:hover {
+    transform: 
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translateY(-340px)
+      rotate(calc(-1 * var(--angle)));
+  }
+}
+
+@media (max-width: 768px) {
+  .featuresSection {
+    padding: 80px 5%;
+  }
+  
+  .sectionHeader h2 {
+    font-size: 2.2rem;
+  }
+  
+  .featureWheel {
+    height: 700px;
+  }
+  
+  .featureItem {
+    transform: 
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translateY(-240px)
+      rotate(calc(-1 * var(--angle)));
+    width: 180px;
+  }
+  
+  .featureItem:hover {
+    transform: 
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translateY(-260px) 
+      rotate(calc(-1 * var(--angle)));
+  }
+  
+  .featuresContainer::before {
+    width: 450px;
+    height: 450px;
+  }
+  
+  .itemContent {
+    padding: 15px;
+    min-width: 150px;
+  }
+  
+  .itemContent h4 {
+    font-size: 1rem;
+  }
+  
+  .itemContent p {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .centerCircle {
+    width: 140px;
+    height: 140px;
+  }
+  
+  .centerIcon {
+    font-size: 3rem;
+  }
+  
+  .featuresContainer::before {
+    width: 350px;
+    height: 350px;
+  }
+  
+  .featureItem {
+    transform: 
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translateY(-200px) 
+      rotate(calc(-1 * var(--angle)));
+    width: 160px;
+  }
+  
+  .featureItem:hover {
+    transform: 
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translateY(-220px)
+      rotate(calc(-1 * var(--angle)));
+  }
+  
+  .itemConnector {
+    top: -60px;
+    height: 60px;
+  }
+}

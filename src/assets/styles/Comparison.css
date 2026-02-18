@@ -1,0 +1,85 @@
+.compareSection {
+  padding: 20px 8% 80px;
+  background: transparent;
+}
+
+.compareHeader {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.compareHeader h2 {
+  font-size: 2.2rem;
+  color: white;
+}
+
+.compareHeader p {
+  color: #b0bec5;
+  margin-top: 10px;
+}
+
+.tableContainer {
+  overflow-x: auto;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.comparisonTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  direction: rtl;
+}
+
+.comparisonTable th, .comparisonTable td {
+  padding: 20px 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.comparisonTable th {
+  background: rgba(255, 255, 255, 0.03);
+  color: #fff;
+  font-weight: bold;
+}
+
+.featureTitle {
+  color: #fff;
+  font-weight: bold;
+  width: 20%;
+}
+
+.traditionalCol {
+  color: #90a4ae;
+  width: 40%;
+}
+
+.blockchainCol {
+  color: #00bcd4;
+  font-weight: bold;
+  width: 40%;
+  background: rgba(0, 188, 212, 0.05); 
+}
+
+.highlightCol {
+  background: rgba(0, 188, 212, 0.15) !important;
+  color: #00bcd4 !important;
+}
+
+.checkIcon {
+  margin-left: 8px;
+}
+
+.comparisonTable tr:hover {
+  background: rgba(255, 255, 255, 0.01);
+}
+
+@media (max-width: 768px) {
+  .comparisonTable {
+    font-size: 0.8rem;
+  }
+  .comparisonTable th, .comparisonTable td {
+    padding: 12px 15px;
+  }
+}

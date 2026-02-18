@@ -1,0 +1,171 @@
+.my-products-root {
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+.my-products-root::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(from 0deg, #ff00c8, #00ffe7, #8b5cf6, #ec4899, #14b8a6, #ff00c8);
+    animation: rotateBG 15s linear infinite;
+    opacity: 0.08;
+    filter: blur(120px);
+    z-index: 0;
+}
+
+@keyframes rotateBG {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.my-products-container {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.product-card2 {
+    background: rgba(15, 23, 42, 0.9) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px);
+    border-radius: 10px !important;
+    transition: all 0.3s ease;
+    margin-bottom: 0.75rem;
+    padding: 0 !important;
+}
+
+.product-card2:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border-color: rgba(59, 130, 246, 0.3) !important;
+}
+
+.card-content {
+    padding: 0.75rem 1rem !important;
+}
+
+.product-title1 {
+    color: #e2e8f0 !important;
+    font-weight: 600 !important;
+    font-size: 2rem !important;
+    margin: 0 !important;
+}
+
+.product-title2 {
+    color: #e2e8f0 !important;
+    font-size: 1.5rem !important;
+    margin: 0 !important;
+}
+
+.action-buttons {
+    gap: 0.5rem !important;
+}
+
+.action-button {
+    padding: 0.25rem 0.5rem !important;
+    font-size: 0.8rem !important;
+    min-width: 70px !important;
+}
+
+.transfer-btn {
+    background: linear-gradient(45deg, #6366f1, #8b5cf6) !important;
+    color: white !important;
+    border-radius: 12px !important;
+    font-size: 0.9rem !important;
+    padding: 0.5rem 1rem !important;
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3) !important;
+    transition: all 0.3s ease !important;
+    border: none !important;
+}
+
+.transfer-btn:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.4) !important;
+    background: linear-gradient(45deg, #7c3aed, #6366f1) !important;
+}
+
+.transfer-btn:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 6px 12px rgba(139, 92, 246, 0.5) !important;
+    background: linear-gradient(45deg, #6366f1, #8b5cf6) !important;
+}
+
+.transfer-btn:focus {
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.6) !important;
+}
+
+.transfer-btn .MuiCircularProgress-root {
+    color: white !important;
+}
+
+.details-btn {
+    color: #94a3b8 !important;
+    border-color: #94a3b8 !important;
+}
+
+.refresh-btn {
+    border-color: #3b82f6 !important;
+    color: #3b82f6 !important;
+}
+
+.refresh-btn:hover {
+    background-color: rgba(59, 130, 246, 0.1) !important;
+}
+
+.empty-state-card {
+    background: rgba(15, 23, 42, 0.9) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px);
+    border-radius: 10px !important;
+    text-align: center;
+    padding: 1.5rem !important;
+}
+
+.create-product-btn {
+    background: linear-gradient(45deg, #3b82f6, #10b981) !important;
+    margin-top: 1rem !important;
+}
+
+.dialog-paper {
+    background: #1e293b !important;
+    color: #e2e8f0 !important;
+    border-radius: 10px !important;
+    padding: 1rem !important;
+}
+
+.dialog-title {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    padding: 1rem !important;
+}
+
+.text-field-input {
+    color: #e2e8f0 !important;
+    background: rgba(15, 23, 42, 0.5) !important;
+    border-radius: 8px !important;
+    text-align: right !important;
+    align-items: end !important;
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.loading-spinner {
+    color: #3b82f6 !important;
+}

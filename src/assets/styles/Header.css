@@ -1,0 +1,425 @@
+.mainHeader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  padding: 20px 0;
+}
+
+.mainHeader.scrolled {
+  background: rgba(10, 10, 10, 0.95);
+  backdrop-filter: blur(15px);
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0, 188, 212, 0.3);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.headerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+.logoIcon {
+  font-size: 1.8rem;
+}
+
+.testModeBadge {
+  background: #ff9800;
+  color: #000;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  margin-left: 8px;
+  vertical-align: middle;
+  cursor: help;
+}
+
+.navMenu ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+}
+
+.navMenu a {
+  text-decoration: none;
+  color: #b0bec5;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+  padding: 5px 0;
+}
+
+.navMenu a:hover {
+  color: #00bcd4;
+}
+
+.navMenu a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #00bcd4;
+  transition: width 0.3s;
+}
+
+.navMenu a:hover::after {
+  width: 100%;
+}
+
+.connectWalletBtn {
+  background: linear-gradient(135deg, rgba(0, 188, 212, 0.15), rgba(0, 188, 212, 0.05));
+  border: 1px solid #00bcd4;
+  color: #00bcd4;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 0.9rem;
+}
+
+.connectWalletBtn:hover {
+  background: #00bcd4;
+  color: #121212;
+  box-shadow: 0 0 20px rgba(0, 188, 212, 0.5);
+  transform: translateY(-2px);
+}
+
+.accountSection {
+  position: relative;
+}
+
+.accountInfoBtn {
+  background: rgba(0, 188, 212, 0.1);
+  border: 1px solid rgba(0, 188, 212, 0.3);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s;
+  min-width: 180px;
+  justify-content: space-between;
+}
+
+.accountInfoBtn:hover {
+  background: rgba(0, 188, 212, 0.2);
+  border-color: #00bcd4;
+  transform: translateY(-1px);
+}
+
+.accountStatus {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot.connected {
+  background: #4caf50;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+}
+
+.dot.disconnected {
+  background: #ff5252;
+}
+
+.walletAddress {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.balanceBadge {
+  background: rgba(0, 188, 212, 0.2);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #00bcd4;
+}
+
+.accountMenu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 320px;
+  background: rgba(20, 20, 20, 0.95);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 188, 212, 0.3);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  animation: slideDown 0.3s ease-out;
+  z-index: 1001;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.accountMenuHeader {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.menuTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+}
+
+.menuIcon {
+  font-size: 1.3rem;
+}
+
+.testTag {
+  background: rgba(255, 152, 0, 0.2);
+  color: #ff9800;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  margin-left: 8px;
+  border: 1px solid rgba(255, 152, 0, 0.3);
+}
+
+.accountDetails {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.detailRow:last-child {
+  margin-bottom: 0;
+}
+
+.detailLabel {
+  color: #b0bec5;
+  font-size: 0.85rem;
+}
+
+.detailValue {
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  font-family: 'Courier New', monospace;
+}
+
+.addressRow {
+  align-items: flex-start;
+}
+
+.addressWithCopy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.addressText {
+  word-break: break-all;
+  max-width: 160px;
+}
+
+.copyBtnInline {
+  background: transparent;
+  border: none;
+  color: #00bcd4;
+  padding: 4px 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 1rem;
+  min-width: 28px;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+}
+
+.copyBtnInline:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.copyBtnInline:active {
+  transform: scale(0.95);
+}
+
+.balanceAmount {
+  font-weight: 700;
+  color: #00bcd4;
+}
+
+.currency {
+  color: #b0bec5;
+}
+
+.pulse {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #4caf50;
+  border-radius: 50%;
+  margin-left: 5px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.statusBadge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.statusBadge.connected {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+}
+
+.accountMenuActions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.disconnectBtn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.3s;
+  border: none;
+  font-size: 0.9rem;
+  background: rgba(244, 67, 54, 0.2);
+  color: #f44336;
+  border: 1px solid rgba(244, 67, 54, 0.3);
+}
+
+.disconnectBtn:hover {
+  background: rgba(244, 67, 54, 0.3);
+  transform: translateY(-2px);
+}
+
+.btnIcon {
+  font-size: 1.1rem;
+}
+
+.accountMenuFooter {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footerNote {
+  color: #78909c;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  display: block;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .navMenu {
+    display: none;
+  }
+  
+  .headerContainer {
+    justify-content: space-between;
+  }
+  
+  .accountInfoBtn {
+    min-width: auto;
+    padding: 8px 12px;
+  }
+  
+  .accountMenu {
+    width: 280px;
+    right: -50%;
+  }
+  
+  .addressText {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.2rem;
+  }
+  
+  .connectWalletBtn {
+    padding: 10px 16px;
+    font-size: 0.8rem;
+  }
+  
+  .accountMenu {
+    width: 250px;
+    right: -80%;
+  }
+  
+  .addressText {
+    max-width: 100px;
+  }
+}
+

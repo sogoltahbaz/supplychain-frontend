@@ -1,0 +1,323 @@
+.footerContainer {
+  background: #0a0a0a;
+  color: #ffffff;
+  padding: 70px 8% 25px;
+  position: relative;
+  border-top: 1px solid rgba(0, 188, 212, 0.1);
+}
+
+.footerContainer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(0, 188, 212, 0.3), 
+    transparent
+  );
+}
+
+.footerContent {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.5fr;
+  gap: 50px;
+  margin-bottom: 50px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about {
+  padding-right: 20px;
+}
+
+.footerLogo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.logoIcon {
+  font-size: 2rem;
+  color: #00bcd4;
+}
+
+.logoText {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.highlight {
+  color: #00bcd4;
+}
+
+.footerDescription {
+  color: #b0bec5;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 15px;
+}
+
+.socialIcon {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b0bec5;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.socialIcon:hover {
+  background: rgba(0, 188, 212, 0.1);
+  color: #00bcd4;
+  border-color: rgba(0, 188, 212, 0.3);
+  transform: translateY(-3px);
+}
+
+/* بخش لینک‌ها */
+.sectionTitle {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.sectionTitle::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 40px;
+  height: 2px;
+  background: #00bcd4;
+  border-radius: 1px;
+}
+
+.footerLinks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerLinks li {
+  margin-bottom: 12px;
+}
+
+.footerLink {
+  color: #b0bec5;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+  padding: 3px 0;
+}
+
+.footerLink:hover {
+  color: #00bcd4;
+  transform: translateX(-5px);
+}
+
+.faqLink {
+  color: #00bcd4;
+  font-weight: 600;
+}
+
+/* بخش شبکه */
+.networkInfo {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.networkItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.networkItem:last-child {
+  margin-bottom: 0;
+}
+
+.networkLabel {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.networkValue {
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.networkStatus {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.statusDot {
+  width: 10px;
+  height: 10px;
+  background: #4caf50;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.3);
+}
+
+.statusDot.active {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.2); opacity: 0.7; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.contractAddress {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.addressLabel {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.addressValue {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.addressValue code {
+  color: #81d4fa;
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  direction: ltr;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.copyBtn {
+  background: transparent;
+  border: none;
+  color: #00bcd4;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  flex-shrink: 0;
+  margin-right: 5px;
+}
+
+.copyBtn:hover {
+  background: rgba(0, 188, 212, 0.1);
+}
+
+/* بخش پایین فوتر */
+.footerBottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 25px;
+  text-align: center;
+}
+
+.copyright {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+.footerNote {
+  color: #00bcd4;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* ریسپانسیو */
+@media (max-width: 900px) {
+  .footerContent {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+  
+  .about {
+    padding-right: 0;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  .footerLinks {
+    display: inline-block;
+    text-align: right;
+  }
+  
+  .sectionTitle::after {
+    right: 50%;
+    transform: translateX(50%);
+  }
+  
+  .socialLinks {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .footerContainer {
+    padding: 50px 5% 20px;
+  }
+  
+  .footerContent {
+    gap: 35px;
+  }
+  
+  .footerLogo {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .networkItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  
+  .footerDescription {
+    font-size: 0.9rem;
+  }
+  
+  .socialIcon {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+}
