@@ -27,7 +27,6 @@ const Footer = () => {
             </li>
           </ul>
         </div>
-
         <div className="footerSection network">
           <h4 className="sectionTitle">شبکه فعال</h4>
           <div className="networkInfo">
